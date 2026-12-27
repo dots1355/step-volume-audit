@@ -1,0 +1,27 @@
+{
+  "dependency_install": [
+    {
+      "name": "cadquery-ocp-novtk",
+      "sha256": "f3165f36899ed54bb1d44860e26f3c533b01521bcc2f5ff0783714a3eaad6130",
+      "source": "https://files.pythonhosted.org/packages/b9/d1/d98a16dbe6b93afef5d898e7900144e1dac256efb502e1b94da82e8fb086/cadquery_ocp_novtk-8.0.1.2.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "version": "8.0.1.2.0"
+    },
+    {
+      "name": "cadquery-ocp-proxy",
+      "sha256": "8b72d2a3c70d4da65e076dab6b526cce754a6f8a63c1c6881954ae034299be8c",
+      "source": "https://files.pythonhosted.org/packages/7c/1f/768382eec43bdf998f9759bec6250a5eacfb34bca65ea6d657b2ae77f0d0/cadquery_ocp_proxy-8.0.1.2.0-py3-none-any.whl",
+      "version": "8.0.1.2.0"
+    }
+  ],
+  "observed_notice_files": [
+    "cadquery_ocp_novtk-8.0.1.2.0.dist-info/licenses/BUILD-MANIFEST.txt",
+    "cadquery_ocp_novtk-8.0.1.2.0.dist-info/licenses/CORRESPONDING-SOURCE.txt",
+    "cadquery_ocp_novtk-8.0.1.2.0.dist-info/licenses/OpenCASCADE-OCCT/LICENSE_LGPL_21.txt",
+    "cadquery_ocp_novtk-8.0.1.2.0.dist-info/licenses/OpenCASCADE-OCCT/OCCT_LGPL_EXCEPTION.txt",
+    "cadquery_ocp_novtk-8.0.1.2.0.dist-info/licenses/THIRD-PARTY-NOTICES.txt"
+  ],
+  "platform": "x86_64",
+  "python": "3.12.16",
+  "scope": "Dependency independently installed from PyPI; binaries and license files are not redistributed here. This records observed metadata and files, not a legal compliance determination.",
+  "upstream_license_expression": "Apache-2.0 AND LGPL-2.1-only WITH OCCT-exception-1.0"
+}
