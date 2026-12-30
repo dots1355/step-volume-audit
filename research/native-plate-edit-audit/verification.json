@@ -1,0 +1,16 @@
+{
+  "paired_unique_inputs": 41,
+  "reset_paths": 164,
+  "edit_reopen_observations": 328,
+  "max_analytic_error_mm3": 1.2391865311656147e-11,
+  "paired_transitions": {
+    "development": {
+      "fixed": 16,
+      "both_pass": 9
+    },
+    "disjoint": {
+      "fixed": 13,
+      "both_pass": 3
+    }
+  }
+}
