@@ -1,0 +1,8 @@
+{
+  "verified_pairs": 246,
+  "quadrature_max_abs_error_mm3": 8.185452315956354e-12,
+  "rounded_status_counts": {
+    "match": 82,
+    "mismatch": 164
+  }
+}
