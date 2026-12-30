@@ -1,0 +1,30 @@
+{
+  "basis": [
+    "1",
+    "delta_width",
+    "delta_ratio",
+    "interaction"
+  ],
+  "axis_cases": 9,
+  "axis_design_rank": 3,
+  "mixed_cases": 16,
+  "rank_after_one_mixed_case": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "full_rank": 4
+}

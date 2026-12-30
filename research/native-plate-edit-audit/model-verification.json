@@ -1,0 +1,115 @@
+{
+  "nominal_shape_difference_mm3": 0.0,
+  "models": {
+    "linearized": {
+      "sha256": "5bcf7aa436543ac4a559dbde8a3dd944bc19df0fe46eabfaba3be86a8e884d1c",
+      "members": [
+        "Document.xml",
+        "Blank.Shape.brp",
+        "Hole1.Shape.brp",
+        "Hole2.Shape.brp",
+        "Hole3.Shape.brp",
+        "Hole4.Shape.brp",
+        "Holes.Shape.brp",
+        "Holes.Shape.Map.txt",
+        "Plate.Shape.brp",
+        "Plate.Shape.Map.txt"
+      ],
+      "objects": {
+        "Params": "Spreadsheet::Sheet",
+        "Blank": "Part::Box",
+        "Hole1": "Part::Cylinder",
+        "Hole2": "Part::Cylinder",
+        "Hole3": "Part::Cylinder",
+        "Hole4": "Part::Cylinder",
+        "Holes": "Part::MultiFuse",
+        "Plate": "Part::Cut"
+      },
+      "cells": {
+        "A1": {
+          "address": "A1",
+          "content": "'Width"
+        },
+        "B1": {
+          "address": "B1",
+          "content": "=120 mm",
+          "alias": "Width"
+        },
+        "A2": {
+          "address": "A2",
+          "content": "'EdgeRatio"
+        },
+        "B2": {
+          "address": "B2",
+          "content": "0.1",
+          "alias": "EdgeRatio"
+        },
+        "A3": {
+          "address": "A3",
+          "content": "'EdgeOffset"
+        },
+        "B3": {
+          "address": "B3",
+          "content": "=0.1 * B1 + 120 mm * (B2 - 0.1)",
+          "alias": "EdgeOffset"
+        }
+      },
+      "license": "MIT"
+    },
+    "repaired": {
+      "sha256": "8cb5bc2cbf59829687a26f43a10319c782d546b9b30f4b560c1c2f30b3ad9913",
+      "members": [
+        "Document.xml",
+        "Blank.Shape.brp",
+        "Hole1.Shape.brp",
+        "Hole2.Shape.brp",
+        "Hole3.Shape.brp",
+        "Hole4.Shape.brp",
+        "Holes.Shape.brp",
+        "Holes.Shape.Map.txt",
+        "Plate.Shape.brp",
+        "Plate.Shape.Map.txt"
+      ],
+      "objects": {
+        "Params": "Spreadsheet::Sheet",
+        "Blank": "Part::Box",
+        "Hole1": "Part::Cylinder",
+        "Hole2": "Part::Cylinder",
+        "Hole3": "Part::Cylinder",
+        "Hole4": "Part::Cylinder",
+        "Holes": "Part::MultiFuse",
+        "Plate": "Part::Cut"
+      },
+      "cells": {
+        "A1": {
+          "address": "A1",
+          "content": "'Width"
+        },
+        "B1": {
+          "address": "B1",
+          "content": "=120 mm",
+          "alias": "Width"
+        },
+        "A2": {
+          "address": "A2",
+          "content": "'EdgeRatio"
+        },
+        "B2": {
+          "address": "B2",
+          "content": "0.1",
+          "alias": "EdgeRatio"
+        },
+        "A3": {
+          "address": "A3",
+          "content": "'EdgeOffset"
+        },
+        "B3": {
+          "address": "B3",
+          "content": "=B1 * B2",
+          "alias": "EdgeOffset"
+        }
+      },
+      "license": "MIT"
+    }
+  }
+}
