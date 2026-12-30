@@ -1,0 +1,7491 @@
+{
+  "schema": 1,
+  "cadquery": "2.7.0",
+  "ocp": "7.8.1.1.post1",
+  "width_pairs": 246,
+  "status_counts": {
+    "match": 82,
+    "mismatch": 164,
+    "indeterminate": 0
+  },
+  "max_analytic_difference_error_mm3": 6.508571459562518e-12,
+  "rows": [
+    {
+      "width_mm": 100,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          90.0,
+          10.0
+        ],
+        [
+          90.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 100.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          90.03125,
+          10.0
+        ],
+        [
+          90.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803932,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 100.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          90.0625,
+          10.0
+        ],
+        [
+          90.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187636,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 100.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          90.125,
+          10.0
+        ],
+        [
+          90.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.9973957379579,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 100.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          90.25,
+          10.0
+        ],
+        [
+          90.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384824,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 100.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          90.375,
+          10.0
+        ],
+        [
+          90.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.929664307513,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 101,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          91.0,
+          10.0
+        ],
+        [
+          91.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 101.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          91.03125,
+          10.0
+        ],
+        [
+          91.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803542,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 101.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          91.0625,
+          10.0
+        ],
+        [
+          91.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188208,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 101.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          91.125,
+          10.0
+        ],
+        [
+          91.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737957504,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 101.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          91.25,
+          10.0
+        ],
+        [
+          91.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384898,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 101.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          91.375,
+          10.0
+        ],
+        [
+          91.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075133,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 102,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          92.0,
+          10.0
+        ],
+        [
+          92.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 102.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          92.03125,
+          10.0
+        ],
+        [
+          92.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803993,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 102.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          92.0625,
+          10.0
+        ],
+        [
+          92.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187533,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 102.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          92.125,
+          10.0
+        ],
+        [
+          92.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.9973957379586,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 102.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          92.25,
+          10.0
+        ],
+        [
+          92.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.9791636138483,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 102.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          92.375,
+          10.0
+        ],
+        [
+          92.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751386,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 103,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          93.0,
+          10.0
+        ],
+        [
+          93.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 103.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          93.03125,
+          10.0
+        ],
+        [
+          93.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.99995930980319,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 103.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          93.0625,
+          10.0
+        ],
+        [
+          93.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187693,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 103.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          93.125,
+          10.0
+        ],
+        [
+          93.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795847,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 103.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          93.25,
+          10.0
+        ],
+        [
+          93.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384976,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 103.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          93.375,
+          10.0
+        ],
+        [
+          93.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751397,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 104,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          94.0,
+          10.0
+        ],
+        [
+          94.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 104.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          94.03125,
+          10.0
+        ],
+        [
+          94.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.99995930980342,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 104.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          94.0625,
+          10.0
+        ],
+        [
+          94.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188833,
+      "volume_delta_mm3": 7.275957614183426e-12,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 104.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          94.125,
+          10.0
+        ],
+        [
+          94.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737958186,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 104.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          94.25,
+          10.0
+        ],
+        [
+          94.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384817,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 104.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          94.375,
+          10.0
+        ],
+        [
+          94.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075137,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 105,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          95.0,
+          10.0
+        ],
+        [
+          95.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 105.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          95.03125,
+          10.0
+        ],
+        [
+          95.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803357,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 105.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          95.0625,
+          10.0
+        ],
+        [
+          95.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476189238,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 105.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          95.125,
+          10.0
+        ],
+        [
+          95.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795813,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 105.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          95.25,
+          10.0
+        ],
+        [
+          95.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.9791636138488,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 105.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          95.375,
+          10.0
+        ],
+        [
+          95.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751272,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 106,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          96.0,
+          10.0
+        ],
+        [
+          96.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 106.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          96.03125,
+          10.0
+        ],
+        [
+          96.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804614,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 106.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          96.0625,
+          10.0
+        ],
+        [
+          96.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618751,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 106.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          96.125,
+          10.0
+        ],
+        [
+          96.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737958314,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 106.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          96.25,
+          10.0
+        ],
+        [
+          96.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384797,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 106.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          96.375,
+          10.0
+        ],
+        [
+          96.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075133,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 107,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          97.0,
+          10.0
+        ],
+        [
+          97.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 107.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          97.03125,
+          10.0
+        ],
+        [
+          97.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803364,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 107.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          97.0625,
+          10.0
+        ],
+        [
+          97.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618833,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 107.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          97.125,
+          10.0
+        ],
+        [
+          97.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737957575,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 107.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          97.25,
+          10.0
+        ],
+        [
+          97.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384938,
+      "volume_delta_mm3": 1.4551915228366852e-11,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 107.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          97.375,
+          10.0
+        ],
+        [
+          97.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751443,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 108,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          98.0,
+          10.0
+        ],
+        [
+          98.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 108.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          98.03125,
+          10.0
+        ],
+        [
+          98.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803542,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 108.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          98.0625,
+          10.0
+        ],
+        [
+          98.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187867,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 108.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          98.125,
+          10.0
+        ],
+        [
+          98.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.9973957379582,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 108.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          98.25,
+          10.0
+        ],
+        [
+          98.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384858,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 108.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          98.375,
+          10.0
+        ],
+        [
+          98.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751392,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 109,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          99.0,
+          10.0
+        ],
+        [
+          99.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 109.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          99.03125,
+          10.0
+        ],
+        [
+          99.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804117,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 109.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          99.0625,
+          10.0
+        ],
+        [
+          99.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188492,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 109.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          99.125,
+          10.0
+        ],
+        [
+          99.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795898,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 109.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          99.25,
+          10.0
+        ],
+        [
+          99.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.9791636138497,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 109.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          99.375,
+          10.0
+        ],
+        [
+          99.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075134,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 110,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          100.0,
+          10.0
+        ],
+        [
+          100.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 110.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          100.03125,
+          10.0
+        ],
+        [
+          100.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803492,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 110.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          100.0625,
+          10.0
+        ],
+        [
+          100.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618872,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 110.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          100.125,
+          10.0
+        ],
+        [
+          100.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795826,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 110.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          100.25,
+          10.0
+        ],
+        [
+          100.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384853,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 110.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          100.375,
+          10.0
+        ],
+        [
+          100.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751508,
+      "volume_delta_mm3": 7.275957614183426e-12,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 111,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          101.0,
+          10.0
+        ],
+        [
+          101.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 111.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          101.03125,
+          10.0
+        ],
+        [
+          101.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804174,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 111.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          101.0625,
+          10.0
+        ],
+        [
+          101.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618884,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 111.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          101.125,
+          10.0
+        ],
+        [
+          101.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737957845,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 7.275957614183426e-12
+    },
+    {
+      "width_mm": 111.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          101.25,
+          10.0
+        ],
+        [
+          101.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.9791636138487,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 111.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          101.375,
+          10.0
+        ],
+        [
+          101.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751375,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 112,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          102.0,
+          10.0
+        ],
+        [
+          102.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 112.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          102.03125,
+          10.0
+        ],
+        [
+          102.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804721,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 112.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          102.0625,
+          10.0
+        ],
+        [
+          102.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 112.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          102.125,
+          10.0
+        ],
+        [
+          102.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795878,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 112.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          102.25,
+          10.0
+        ],
+        [
+          102.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384867,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 112.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          102.375,
+          10.0
+        ],
+        [
+          102.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751375,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 113,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          103.0,
+          10.0
+        ],
+        [
+          103.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 113.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          103.03125,
+          10.0
+        ],
+        [
+          103.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803293,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 113.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          103.0625,
+          10.0
+        ],
+        [
+          103.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476186836,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 113.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          103.125,
+          10.0
+        ],
+        [
+          103.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795941,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 113.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          103.25,
+          10.0
+        ],
+        [
+          103.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384958,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 113.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          103.375,
+          10.0
+        ],
+        [
+          103.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751358,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 114,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          104.0,
+          10.0
+        ],
+        [
+          104.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 114.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          104.03125,
+          10.0
+        ],
+        [
+          104.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803996,
+      "volume_delta_mm3": 1.4551915228366852e-11,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 114.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          104.0625,
+          10.0
+        ],
+        [
+          104.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187234,
+      "volume_delta_mm3": 7.275957614183426e-12,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 114.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          104.125,
+          10.0
+        ],
+        [
+          104.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737958584,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 114.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          104.25,
+          10.0
+        ],
+        [
+          104.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384863,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 114.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          104.375,
+          10.0
+        ],
+        [
+          104.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075136,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 115,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          105.0,
+          10.0
+        ],
+        [
+          105.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 115.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          105.03125,
+          10.0
+        ],
+        [
+          105.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803755,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 115.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          105.0625,
+          10.0
+        ],
+        [
+          105.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187973,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 115.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          105.125,
+          10.0
+        ],
+        [
+          105.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795934,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 115.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          105.25,
+          10.0
+        ],
+        [
+          105.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384898,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 115.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          105.375,
+          10.0
+        ],
+        [
+          105.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.929664307514,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 116,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          106.0,
+          10.0
+        ],
+        [
+          106.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 116.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          106.03125,
+          10.0
+        ],
+        [
+          106.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804622,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 116.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          106.0625,
+          10.0
+        ],
+        [
+          106.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188797,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 116.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          106.125,
+          10.0
+        ],
+        [
+          106.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737958826,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 116.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          106.25,
+          10.0
+        ],
+        [
+          106.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384877,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 116.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          106.375,
+          10.0
+        ],
+        [
+          106.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751358,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 117,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          107.0,
+          10.0
+        ],
+        [
+          107.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 117.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          107.03125,
+          10.0
+        ],
+        [
+          107.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804053,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 117.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          107.0625,
+          10.0
+        ],
+        [
+          107.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618837,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 117.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          107.125,
+          10.0
+        ],
+        [
+          107.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795922,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 117.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          107.25,
+          10.0
+        ],
+        [
+          107.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384745,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 117.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          107.375,
+          10.0
+        ],
+        [
+          107.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751443,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 118,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          108.0,
+          10.0
+        ],
+        [
+          108.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 118.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          108.03125,
+          10.0
+        ],
+        [
+          108.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804408,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 118.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          108.0625,
+          10.0
+        ],
+        [
+          108.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187476,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 118.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          108.125,
+          10.0
+        ],
+        [
+          108.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795868,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 118.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          108.25,
+          10.0
+        ],
+        [
+          108.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.9791636138492,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 118.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          108.375,
+          10.0
+        ],
+        [
+          108.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075143,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 119,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          109.0,
+          10.0
+        ],
+        [
+          109.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 119.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          109.03125,
+          10.0
+        ],
+        [
+          109.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803385,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 119.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          109.0625,
+          10.0
+        ],
+        [
+          109.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618823,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 119.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          109.125,
+          10.0
+        ],
+        [
+          109.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795837,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 119.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          109.25,
+          10.0
+        ],
+        [
+          109.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.9791636138491,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 119.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          109.375,
+          10.0
+        ],
+        [
+          109.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751443,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 120,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          110.0,
+          10.0
+        ],
+        [
+          110.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 120.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          110.03125,
+          10.0
+        ],
+        [
+          110.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803357,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 120.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          110.0625,
+          10.0
+        ],
+        [
+          110.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188996,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 120.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          110.125,
+          10.0
+        ],
+        [
+          110.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795814,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 120.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          110.25,
+          10.0
+        ],
+        [
+          110.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384921,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 120.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          110.375,
+          10.0
+        ],
+        [
+          110.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751375,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 121,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          111.0,
+          10.0
+        ],
+        [
+          111.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 121.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          111.03125,
+          10.0
+        ],
+        [
+          111.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803343,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 121.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          111.0625,
+          10.0
+        ],
+        [
+          111.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188428,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 121.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          111.125,
+          10.0
+        ],
+        [
+          111.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795782,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 121.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          111.25,
+          10.0
+        ],
+        [
+          111.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384839,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 121.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          111.375,
+          10.0
+        ],
+        [
+          111.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075142,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 122,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          112.0,
+          10.0
+        ],
+        [
+          112.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 122.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          112.03125,
+          10.0
+        ],
+        [
+          112.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803954,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 122.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          112.0625,
+          10.0
+        ],
+        [
+          112.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.9996744761882,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 122.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          112.125,
+          10.0
+        ],
+        [
+          112.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795836,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 122.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          112.25,
+          10.0
+        ],
+        [
+          112.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384895,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 122.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          112.375,
+          10.0
+        ],
+        [
+          112.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751497,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 123,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          113.0,
+          10.0
+        ],
+        [
+          113.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 123.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          113.03125,
+          10.0
+        ],
+        [
+          113.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804607,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 123.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          113.0625,
+          10.0
+        ],
+        [
+          113.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618857,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 123.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          113.125,
+          10.0
+        ],
+        [
+          113.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737958044,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 123.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          113.25,
+          10.0
+        ],
+        [
+          113.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384786,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 123.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          113.375,
+          10.0
+        ],
+        [
+          113.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075141,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 124,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          114.0,
+          10.0
+        ],
+        [
+          114.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 124.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          114.03125,
+          10.0
+        ],
+        [
+          114.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804039,
+      "volume_delta_mm3": -1.4551915228366852e-11,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 124.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          114.0625,
+          10.0
+        ],
+        [
+          114.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187618,
+      "volume_delta_mm3": -1.4551915228366852e-11,
+      "area_delta_mm2": 7.275957614183426e-12
+    },
+    {
+      "width_mm": 124.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          114.125,
+          10.0
+        ],
+        [
+          114.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.9973957379577,
+      "volume_delta_mm3": -1.4551915228366852e-11,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 124.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          114.25,
+          10.0
+        ],
+        [
+          114.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384965,
+      "volume_delta_mm3": -1.4551915228366852e-11,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 124.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          114.375,
+          10.0
+        ],
+        [
+          114.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751352,
+      "volume_delta_mm3": -1.4551915228366852e-11,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 125,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          115.0,
+          10.0
+        ],
+        [
+          115.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 125.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          115.03125,
+          10.0
+        ],
+        [
+          115.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804295,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 125.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          115.0625,
+          10.0
+        ],
+        [
+          115.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188797,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 125.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          115.125,
+          10.0
+        ],
+        [
+          115.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795756,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 125.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          115.25,
+          10.0
+        ],
+        [
+          115.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384819,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 125.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          115.375,
+          10.0
+        ],
+        [
+          115.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075136,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 126,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          116.0,
+          10.0
+        ],
+        [
+          116.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 126.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          116.03125,
+          10.0
+        ],
+        [
+          116.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804835,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 126.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          116.0625,
+          10.0
+        ],
+        [
+          116.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188584,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 126.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          116.125,
+          10.0
+        ],
+        [
+          116.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737957916,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 126.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          116.25,
+          10.0
+        ],
+        [
+          116.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384735,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 126.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          116.375,
+          10.0
+        ],
+        [
+          116.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751397,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 127,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          117.0,
+          10.0
+        ],
+        [
+          117.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 127.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          117.03125,
+          10.0
+        ],
+        [
+          117.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803584,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 127.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          117.0625,
+          10.0
+        ],
+        [
+          117.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187973,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 127.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          117.125,
+          10.0
+        ],
+        [
+          117.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795814,
+      "volume_delta_mm3": 1.4551915228366852e-11,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 127.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          117.25,
+          10.0
+        ],
+        [
+          117.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384932,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 127.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          117.375,
+          10.0
+        ],
+        [
+          117.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751363,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 128,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          118.0,
+          10.0
+        ],
+        [
+          118.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 128.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          118.03125,
+          10.0
+        ],
+        [
+          118.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803812,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 128.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          118.0625,
+          10.0
+        ],
+        [
+          118.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187987,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 128.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          118.125,
+          10.0
+        ],
+        [
+          118.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795726,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 128.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          118.25,
+          10.0
+        ],
+        [
+          118.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384951,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 128.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          118.375,
+          10.0
+        ],
+        [
+          118.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751397,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 129,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          119.0,
+          10.0
+        ],
+        [
+          119.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 129.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          119.03125,
+          10.0
+        ],
+        [
+          119.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804593,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 129.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          119.0625,
+          10.0
+        ],
+        [
+          119.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188186,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 129.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          119.125,
+          10.0
+        ],
+        [
+          119.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737959266,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 129.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          119.25,
+          10.0
+        ],
+        [
+          119.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384809,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 129.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          119.375,
+          10.0
+        ],
+        [
+          119.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751395,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 130,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          120.0,
+          10.0
+        ],
+        [
+          120.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 130.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          120.03125,
+          10.0
+        ],
+        [
+          120.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804082,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 130.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          120.0625,
+          10.0
+        ],
+        [
+          120.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187874,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 130.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          120.125,
+          10.0
+        ],
+        [
+          120.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795799,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 130.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          120.25,
+          10.0
+        ],
+        [
+          120.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384941,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 130.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          120.375,
+          10.0
+        ],
+        [
+          120.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075133,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 131,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          121.0,
+          10.0
+        ],
+        [
+          121.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 131.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          121.03125,
+          10.0
+        ],
+        [
+          121.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804309,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 131.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          121.0625,
+          10.0
+        ],
+        [
+          121.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618854,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 131.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          121.125,
+          10.0
+        ],
+        [
+          121.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737958925,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 131.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          121.25,
+          10.0
+        ],
+        [
+          121.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384819,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 131.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          121.375,
+          10.0
+        ],
+        [
+          121.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751352,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 132,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          122.0,
+          10.0
+        ],
+        [
+          122.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 132.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          122.03125,
+          10.0
+        ],
+        [
+          122.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.99995930980465,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 132.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          122.0625,
+          10.0
+        ],
+        [
+          122.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188343,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 132.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          122.125,
+          10.0
+        ],
+        [
+          122.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795861,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 132.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          122.25,
+          10.0
+        ],
+        [
+          122.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384816,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 132.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          122.375,
+          10.0
+        ],
+        [
+          122.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075135,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 133,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          123.0,
+          10.0
+        ],
+        [
+          123.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 133.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          123.03125,
+          10.0
+        ],
+        [
+          123.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803485,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 133.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          123.0625,
+          10.0
+        ],
+        [
+          123.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476188,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 133.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          123.125,
+          10.0
+        ],
+        [
+          123.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737958925,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 133.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          123.25,
+          10.0
+        ],
+        [
+          123.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384867,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 133.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          123.375,
+          10.0
+        ],
+        [
+          123.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751392,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 134,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          124.0,
+          10.0
+        ],
+        [
+          124.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 134.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          124.03125,
+          10.0
+        ],
+        [
+          124.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309805197,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 134.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          124.0625,
+          10.0
+        ],
+        [
+          124.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618811,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 134.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          124.125,
+          10.0
+        ],
+        [
+          124.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795949,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 134.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          124.25,
+          10.0
+        ],
+        [
+          124.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384912,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 134.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          124.375,
+          10.0
+        ],
+        [
+          124.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751386,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 135,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          125.0,
+          10.0
+        ],
+        [
+          125.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 135.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          125.03125,
+          10.0
+        ],
+        [
+          125.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804211,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 135.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          125.0625,
+          10.0
+        ],
+        [
+          125.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187362,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 135.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          125.125,
+          10.0
+        ],
+        [
+          125.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795921,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 135.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          125.25,
+          10.0
+        ],
+        [
+          125.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384837,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 135.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          125.375,
+          10.0
+        ],
+        [
+          125.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751468,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 136,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          126.0,
+          10.0
+        ],
+        [
+          126.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 136.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          126.03125,
+          10.0
+        ],
+        [
+          126.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309803279,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 136.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          126.0625,
+          10.0
+        ],
+        [
+          126.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618788,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 136.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          126.125,
+          10.0
+        ],
+        [
+          126.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.9973957379586,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 136.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          126.25,
+          10.0
+        ],
+        [
+          126.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384935,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 136.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          126.375,
+          10.0
+        ],
+        [
+          126.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.9296643075139,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 137,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          127.0,
+          10.0
+        ],
+        [
+          127.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 137.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          127.03125,
+          10.0
+        ],
+        [
+          127.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.99995930980384,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 137.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          127.0625,
+          10.0
+        ],
+        [
+          127.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618901,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 137.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          127.125,
+          10.0
+        ],
+        [
+          127.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795874,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 137.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          127.25,
+          10.0
+        ],
+        [
+          127.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384978,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": -3.637978807091713e-12
+    },
+    {
+      "width_mm": 137.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          127.375,
+          10.0
+        ],
+        [
+          127.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751454,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 138,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          128.0,
+          10.0
+        ],
+        [
+          128.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 138.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          128.03125,
+          10.0
+        ],
+        [
+          128.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309804545,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 138.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          128.0625,
+          10.0
+        ],
+        [
+          128.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618836,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 3.637978807091713e-12
+    },
+    {
+      "width_mm": 138.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          128.125,
+          10.0
+        ],
+        [
+          128.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795897,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 138.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          128.25,
+          10.0
+        ],
+        [
+          128.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384924,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 138.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          128.375,
+          10.0
+        ],
+        [
+          128.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751483,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 139,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          129.0,
+          10.0
+        ],
+        [
+          129.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 139.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          129.03125,
+          10.0
+        ],
+        [
+          129.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.999959309802641,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 139.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          129.0625,
+          10.0
+        ],
+        [
+          129.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.99967447618657,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 139.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          129.125,
+          10.0
+        ],
+        [
+          129.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.99739573795916,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 139.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          129.25,
+          10.0
+        ],
+        [
+          129.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384961,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 139.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          129.375,
+          10.0
+        ],
+        [
+          129.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751318,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 140,
+      "expected_center_error_mm": 0.0,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          50.0
+        ],
+        [
+          130.0,
+          10.0
+        ],
+        [
+          130.0,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 0.0,
+      "step_boolean_difference_mm3": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 140.0625,
+      "expected_center_error_mm": 0.03125,
+      "correct_status": "match",
+      "rounded_status": "match",
+      "rounded_reason": "scoped geometry",
+      "rounded_step_centers_mm": [
+        [
+          10.03125,
+          10.0
+        ],
+        [
+          10.03125,
+          50.0
+        ],
+        [
+          130.03125,
+          10.0
+        ],
+        [
+          130.03125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 15.999959309802762,
+      "step_boolean_difference_mm3": 15.99995930980273,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 140.125,
+      "expected_center_error_mm": 0.0625,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "hole tolerance",
+      "rounded_step_centers_mm": [
+        [
+          10.0625,
+          10.0
+        ],
+        [
+          10.0625,
+          50.0
+        ],
+        [
+          130.0625,
+          10.0
+        ],
+        [
+          130.0625,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 31.999674476186556,
+      "step_boolean_difference_mm3": 31.999674476187685,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 140.25,
+      "expected_center_error_mm": 0.125,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.125,
+          10.0
+        ],
+        [
+          10.125,
+          50.0
+        ],
+        [
+          130.125,
+          10.0
+        ],
+        [
+          130.125,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 63.997395737957504,
+      "step_boolean_difference_mm3": 63.997395737958854,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 140.5,
+      "expected_center_error_mm": 0.25,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.25,
+          10.0
+        ],
+        [
+          10.25,
+          50.0
+        ],
+        [
+          130.25,
+          10.0
+        ],
+        [
+          130.25,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 127.97916361384387,
+      "step_boolean_difference_mm3": 127.97916361384966,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    },
+    {
+      "width_mm": 140.75,
+      "expected_center_error_mm": 0.375,
+      "correct_status": "match",
+      "rounded_status": "mismatch",
+      "rounded_reason": "material envelope",
+      "rounded_step_centers_mm": [
+        [
+          10.375,
+          10.0
+        ],
+        [
+          10.375,
+          50.0
+        ],
+        [
+          130.375,
+          10.0
+        ],
+        [
+          130.375,
+          50.0
+        ]
+      ],
+      "analytic_difference_mm3": 191.92966430750857,
+      "step_boolean_difference_mm3": 191.92966430751318,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0
+    }
+  ],
+  "controls": {
+    "shift_inside": {
+      "status": "match",
+      "reason": "scoped geometry",
+      "volume": 56231.50456136199,
+      "area": 17750.12385965955,
+      "centroid": [
+        60.24885580480052,
+        29.999999999999996,
+        4.000000000000001
+      ],
+      "bounds": [
+        0.0,
+        0.0,
+        0.0,
+        120.5,
+        60.0,
+        8.0
+      ],
+      "missing_required_mm3": 0.0,
+      "excess_allowed_mm3": 0.0,
+      "holes": [
+        [
+          10.04,
+          10.0,
+          4.0
+        ],
+        [
+          10.04,
+          50.0,
+          4.0
+        ],
+        [
+          110.54,
+          10.0,
+          4.0
+        ],
+        [
+          110.54,
+          50.0,
+          4.0
+        ]
+      ],
+      "center_errors_mm": [
+        0.03999999999999915,
+        0.03999999999999915,
+        0.04000000000000625,
+        0.04000000000000625
+      ],
+      "radius_errors_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured_rebuild_difference_mm3": 0.0
+    },
+    "shift_boundary": {
+      "status": "match",
+      "reason": "scoped geometry",
+      "volume": 56231.50456136199,
+      "area": 17750.12385965955,
+      "centroid": [
+        60.248569756000784,
+        29.999999999999996,
+        4.0
+      ],
+      "bounds": [
+        0.0,
+        0.0,
+        0.0,
+        120.5,
+        60.0,
+        8.0
+      ],
+      "missing_required_mm3": 0.0,
+      "excess_allowed_mm3": 0.0,
+      "holes": [
+        [
+          10.05,
+          10.0,
+          4.0
+        ],
+        [
+          10.05,
+          50.0,
+          4.0
+        ],
+        [
+          110.55,
+          10.0,
+          4.0
+        ],
+        [
+          110.55,
+          50.0,
+          4.0
+        ]
+      ],
+      "center_errors_mm": [
+        0.05000000000000071,
+        0.05000000000000071,
+        0.04999999999999716,
+        0.04999999999999716
+      ],
+      "radius_errors_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured_rebuild_difference_mm3": 0.0
+    },
+    "shift_outside": {
+      "status": "mismatch",
+      "reason": "hole tolerance",
+      "volume": 56231.50456136199,
+      "area": 17750.12385965955,
+      "centroid": [
+        60.24828370720107,
+        29.999999999999996,
+        4.0
+      ],
+      "bounds": [
+        0.0,
+        0.0,
+        0.0,
+        120.5,
+        60.0,
+        8.0
+      ],
+      "missing_required_mm3": 0.0,
+      "excess_allowed_mm3": 0.0,
+      "holes": [
+        [
+          10.06,
+          10.0,
+          4.0
+        ],
+        [
+          10.06,
+          50.0,
+          4.0
+        ],
+        [
+          110.56,
+          10.0,
+          4.0
+        ],
+        [
+          110.56,
+          50.0,
+          4.0
+        ]
+      ],
+      "center_errors_mm": [
+        0.0600000000000005,
+        0.0600000000000005,
+        0.060000000000002274,
+        0.060000000000002274
+      ],
+      "radius_errors_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "radius_inside": {
+      "status": "match",
+      "reason": "scoped geometry",
+      "volume": 56199.17380304537,
+      "area": 17750.083647273583,
+      "centroid": [
+        60.24999999999939,
+        30.000000000000004,
+        4.0
+      ],
+      "bounds": [
+        0.0,
+        0.0,
+        0.0,
+        120.5,
+        60.0,
+        8.0
+      ],
+      "missing_required_mm3": 0.0,
+      "excess_allowed_mm3": 0.0,
+      "holes": [
+        [
+          10.0,
+          10.0,
+          4.04
+        ],
+        [
+          10.0,
+          50.0,
+          4.04
+        ],
+        [
+          110.5,
+          10.0,
+          4.04
+        ],
+        [
+          110.5,
+          50.0,
+          4.04
+        ]
+      ],
+      "center_errors_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radius_errors_mm": [
+        0.040000000000000036,
+        0.040000000000000036,
+        0.040000000000000036,
+        0.040000000000000036
+      ],
+      "measured_rebuild_difference_mm3": 0.0
+    },
+    "radius_outside": {
+      "status": "mismatch",
+      "reason": "hole tolerance",
+      "volume": 56182.88778672916,
+      "area": 17750.03338179113,
+      "centroid": [
+        60.24999999999939,
+        29.999999999999996,
+        4.0
+      ],
+      "bounds": [
+        0.0,
+        0.0,
+        0.0,
+        120.5,
+        60.0,
+        8.0
+      ],
+      "missing_required_mm3": 0.0,
+      "excess_allowed_mm3": 0.0,
+      "holes": [
+        [
+          10.0,
+          10.0,
+          4.06
+        ],
+        [
+          10.0,
+          50.0,
+          4.06
+        ],
+        [
+          110.5,
+          10.0,
+          4.06
+        ],
+        [
+          110.5,
+          50.0,
+          4.06
+        ]
+      ],
+      "center_errors_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radius_errors_mm": [
+        0.05999999999999961,
+        0.05999999999999961,
+        0.05999999999999961,
+        0.05999999999999961
+      ]
+    },
+    "blind": {
+      "status": "mismatch",
+      "reason": "material envelope",
+      "volume": 56251.61075434497,
+      "area": 18142.194622827556,
+      "centroid": [
+        60.24999999999942,
+        29.999999999999996,
+        3.9985881388778433
+      ],
+      "bounds": [
+        0.0,
+        0.0,
+        0.0,
+        120.5,
+        60.0,
+        8.0
+      ],
+      "missing_required_mm3": 0.0,
+      "excess_allowed_mm3": 19.113449704440317
+    },
+    "extra_hole": {
+      "status": "mismatch",
+      "reason": "material envelope",
+      "volume": 56206.371820133274,
+      "area": 17794.10615680981,
+      "centroid": [
+        60.249999999999396,
+        30.000000000000004,
+        3.999999999999999
+      ],
+      "bounds": [
+        0.0,
+        0.0,
+        0.0,
+        120.5,
+        60.0,
+        8.0
+      ],
+      "missing_required_mm3": 25.132741228718338,
+      "excess_allowed_mm3": 0.0
+    },
+    "hidden_cavity": {
+      "status": "mismatch",
+      "reason": "material envelope",
+      "volume": 56231.24276197417,
+      "area": 17752.480054149743,
+      "centroid": [
+        60.24999999999941,
+        30.000000000000004,
+        3.9999991270442776
+      ],
+      "bounds": [
+        0.0,
+        0.0,
+        0.0,
+        120.5,
+        60.0,
+        8.0
+      ],
+      "missing_required_mm3": 0.2617993877992635,
+      "excess_allowed_mm3": 0.0
+    }
+  }
+}
