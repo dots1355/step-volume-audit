@@ -1,0 +1,5805 @@
+{
+  "revision": "074e054b075af5911112c4efd7e20c08356ab9dd",
+  "source_sha256": {
+    "data/templates/depthbenchcad_tasks.json": "c83689bc9e1b4da36813919fcd3eb9eef3bc6eaf0639259fde6172092b0ab55d",
+    "data/generations/depthbenchcad_A_generations.jsonl": "74b10b23a926a75919fdde3556955d1bffdb66d9b52340da289dc52c307d070d",
+    "data/generations/depthbenchcad_B_generations.jsonl": "b298abc382da584faadb85d22d2d1750b9e8d2b3f54a48cae5b7e2d76770815a",
+    "data/records/depthbenchcad_A_audits.jsonl": "4573f7f8a3a0c1d01efe6a87a377afdedfa6e23a1709e0ffa66749d35d0332f4",
+    "data/records/depthbenchcad_B_audits.jsonl": "4dbfa5342d35ac2945c7018df299e1e93ff26fdfe80a62b874b4ea4d9b448c16"
+  },
+  "edit_types": [
+    "local",
+    "boundary",
+    "linked",
+    "semantic"
+  ],
+  "allocations": 35,
+  "generations": 2760,
+  "audit_rows": 44160,
+  "cells": [
+    {
+      "environment": "A",
+      "system": "S1",
+      "calibration_n": 120,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 240,
+          "full_pass": 92,
+          "full_fail": 148,
+          "false_accept_mass": "135",
+          "accept_mass": "227",
+          "two_stage_mean_checks": "307/20",
+          "false_accept_given_full_fail": "135/148",
+          "full_fail_given_accept": "135/227"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 240,
+          "full_pass": 92,
+          "full_fail": 148,
+          "false_accept_mass": "144257/1820",
+          "accept_mass": "311697/1820",
+          "two_stage_mean_checks": "457297/36400",
+          "false_accept_given_full_fail": "144257/269360",
+          "full_fail_given_accept": "144257/311697"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 240,
+          "full_pass": 92,
+          "full_fail": 148,
+          "false_accept_mass": "155/2",
+          "accept_mass": "339/2",
+          "two_stage_mean_checks": "499/40",
+          "false_accept_given_full_fail": "155/296",
+          "full_fail_given_accept": "155/339"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 92,
+          "full_fail": 148,
+          "false_accept_mass": "26",
+          "accept_mass": "118",
+          "two_stage_mean_checks": "99/10",
+          "false_accept_given_full_fail": "13/74",
+          "full_fail_given_accept": "13/59"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 92,
+          "full_fail": 148,
+          "false_accept_mass": "26",
+          "accept_mass": "118",
+          "two_stage_mean_checks": "99/10",
+          "false_accept_given_full_fail": "13/74",
+          "full_fail_given_accept": "13/59"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 92,
+          "full_fail": 148,
+          "false_accept_mass": "26",
+          "accept_mass": "118",
+          "two_stage_mean_checks": "99/10",
+          "false_accept_given_full_fail": "13/74",
+          "full_fail_given_accept": "13/59"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 92,
+          "full_fail": 148,
+          "false_accept_mass": "26",
+          "accept_mass": "118",
+          "two_stage_mean_checks": "99/10",
+          "false_accept_given_full_fail": "13/74",
+          "full_fail_given_accept": "13/59"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 92,
+          "full_fail": 148,
+          "false_accept_mass": "26",
+          "accept_mass": "118",
+          "two_stage_mean_checks": "99/10",
+          "false_accept_given_full_fail": "13/74",
+          "full_fail_given_accept": "13/59"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "13",
+          "test_mass": "26"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "297/16",
+          "test_mass": "347/8"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "299/12",
+          "test_mass": "572/9"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "519/16",
+          "test_mass": "175/2"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "42",
+          "test_mass": "115"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "227/16",
+          "test_mass": "287/8"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "955/48",
+          "test_mass": "323/6"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "2563/96",
+          "test_mass": "599/8"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "279/8",
+          "test_mass": "401/4"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "187/12",
+          "test_mass": "409/9"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "259/12",
+          "test_mass": "3089/48"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "1019/36",
+          "test_mass": "1565/18"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "137/8",
+          "test_mass": "879/16"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "361/16",
+          "test_mass": "301/4"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "18",
+          "test_mass": "65"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "19",
+          "test_mass": "717/16"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "103/4",
+          "test_mass": "1051/16"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "3259/96",
+          "test_mass": "1445/16"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "355/8",
+          "test_mass": "481/4"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "1967/96",
+          "test_mass": "447/8"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "3561/128",
+          "test_mass": "155/2"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "1769/48",
+          "test_mass": "9977/96"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "719/32",
+          "test_mass": "803/12"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "1435/48",
+          "test_mass": "1443/16"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "191/8",
+          "test_mass": "313/4"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "319/12",
+          "test_mass": "613/9"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "1135/32",
+          "test_mass": "8971/96"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "424/9",
+          "test_mass": "2249/18"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "923/32",
+          "test_mass": "645/8"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "233/6",
+          "test_mass": "10363/96"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "563/18",
+          "test_mass": "1693/18"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "589/16",
+          "test_mass": "1555/16"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "199/4",
+          "test_mass": "1037/8"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "81/2",
+          "test_mass": "901/8"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "52",
+          "test_mass": "135"
+        }
+      ]
+    },
+    {
+      "environment": "A",
+      "system": "S2",
+      "calibration_n": 120,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 240,
+          "full_pass": 27,
+          "full_fail": 213,
+          "false_accept_mass": "181",
+          "accept_mass": "208",
+          "two_stage_mean_checks": "72/5",
+          "false_accept_given_full_fail": "181/213",
+          "full_fail_given_accept": "181/208"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 240,
+          "full_pass": 27,
+          "full_fail": 213,
+          "false_accept_mass": "39162/455",
+          "accept_mass": "51447/455",
+          "two_stage_mean_checks": "87847/9100",
+          "false_accept_given_full_fail": "13054/32305",
+          "full_fail_given_accept": "13054/17149"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 240,
+          "full_pass": 27,
+          "full_fail": 213,
+          "false_accept_mass": "10625/128",
+          "accept_mass": "14081/128",
+          "two_stage_mean_checks": "24321/2560",
+          "false_accept_given_full_fail": "10625/27264",
+          "full_fail_given_accept": "10625/14081"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 27,
+          "full_fail": 213,
+          "false_accept_mass": "25",
+          "accept_mass": "52",
+          "two_stage_mean_checks": "33/5",
+          "false_accept_given_full_fail": "25/213",
+          "full_fail_given_accept": "25/52"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 27,
+          "full_fail": 213,
+          "false_accept_mass": "25",
+          "accept_mass": "52",
+          "two_stage_mean_checks": "33/5",
+          "false_accept_given_full_fail": "25/213",
+          "full_fail_given_accept": "25/52"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 27,
+          "full_fail": 213,
+          "false_accept_mass": "25",
+          "accept_mass": "52",
+          "two_stage_mean_checks": "33/5",
+          "false_accept_given_full_fail": "25/213",
+          "full_fail_given_accept": "25/52"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 27,
+          "full_fail": 213,
+          "false_accept_mass": "25",
+          "accept_mass": "52",
+          "two_stage_mean_checks": "33/5",
+          "false_accept_given_full_fail": "25/213",
+          "full_fail_given_accept": "25/52"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 27,
+          "full_fail": 213,
+          "false_accept_mass": "25",
+          "accept_mass": "52",
+          "two_stage_mean_checks": "33/5",
+          "false_accept_given_full_fail": "25/213",
+          "full_fail_given_accept": "25/52"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "13",
+          "test_mass": "25"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "301/16",
+          "test_mass": "693/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "473/18",
+          "test_mass": "1189/18"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "291/8",
+          "test_mass": "381/4"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "49",
+          "test_mass": "133"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "229/16",
+          "test_mass": "139/4"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "995/48",
+          "test_mass": "5197/96"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "1409/48",
+          "test_mass": "7537/96"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "163/4",
+          "test_mass": "435/4"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "33/2",
+          "test_mass": "1595/36"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "571/24",
+          "test_mass": "523/8"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "135/4",
+          "test_mass": "272/3"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "157/8",
+          "test_mass": "219/4"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "111/4",
+          "test_mass": "1233/16"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "23",
+          "test_mass": "66"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "311/16",
+          "test_mass": "361/8"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "163/6",
+          "test_mass": "1663/24"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "227/6",
+          "test_mass": "9631/96"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "835/16",
+          "test_mass": "1129/8"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "1039/48",
+          "test_mass": "2735/48"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "3931/128",
+          "test_mass": "10625/128"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "1383/32",
+          "test_mass": "11077/96"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "605/24",
+          "test_mass": "6659/96"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "1145/32",
+          "test_mass": "4649/48"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "477/16",
+          "test_mass": "659/8"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "509/18",
+          "test_mass": "2633/36"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "955/24",
+          "test_mass": "427/4"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "2021/36",
+          "test_mass": "1358/9"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "98/3",
+          "test_mass": "1413/16"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "93/2",
+          "test_mass": "11891/96"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "697/18",
+          "test_mass": "417/4"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "85/2",
+          "test_mass": "917/8"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "981/16",
+          "test_mass": "1313/8"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "51",
+          "test_mass": "134"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "68",
+          "test_mass": "181"
+        }
+      ]
+    },
+    {
+      "environment": "A",
+      "system": "S3",
+      "calibration_n": 120,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "181",
+          "accept_mass": "181",
+          "two_stage_mean_checks": "261/20",
+          "false_accept_given_full_fail": "181/240",
+          "full_fail_given_accept": "1"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "54497/910",
+          "accept_mass": "54497/910",
+          "two_stage_mean_checks": "127297/18200",
+          "false_accept_given_full_fail": "54497/218400",
+          "full_fail_given_accept": "1"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "13985/256",
+          "accept_mass": "13985/256",
+          "two_stage_mean_checks": "6893/1024",
+          "false_accept_given_full_fail": "2797/12288",
+          "full_fail_given_accept": "1"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "7",
+          "accept_mass": "7",
+          "two_stage_mean_checks": "87/20",
+          "false_accept_given_full_fail": "7/240",
+          "full_fail_given_accept": "1"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "265/16",
+          "accept_mass": "265/16",
+          "two_stage_mean_checks": "309/64",
+          "false_accept_given_full_fail": "53/768",
+          "full_fail_given_accept": "1"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "7",
+          "accept_mass": "7",
+          "two_stage_mean_checks": "87/20",
+          "false_accept_given_full_fail": "7/240",
+          "full_fail_given_accept": "1"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "7",
+          "accept_mass": "7",
+          "two_stage_mean_checks": "87/20",
+          "false_accept_given_full_fail": "7/240",
+          "full_fail_given_accept": "1"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "7",
+          "accept_mass": "7",
+          "two_stage_mean_checks": "87/20",
+          "false_accept_given_full_fail": "7/240",
+          "full_fail_given_accept": "1"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "14",
+          "test_mass": "7"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "271/16",
+          "test_mass": "319/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "215/9",
+          "test_mass": "1361/36"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "147/4",
+          "test_mass": "1031/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "58",
+          "test_mass": "106"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "211/16",
+          "test_mass": "265/16"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "145/8",
+          "test_mass": "1405/48"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "449/16",
+          "test_mass": "1147/24"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "365/8",
+          "test_mass": "1237/16"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "122/9",
+          "test_mass": "277/12"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "681/32",
+          "test_mass": "1739/48"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "431/12",
+          "test_mass": "523/9"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "127/8",
+          "test_mass": "453/16"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "225/8",
+          "test_mass": "367/8"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "21",
+          "test_mass": "38"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "295/16",
+          "test_mass": "95/4"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "2483/96",
+          "test_mass": "4171/96"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "1919/48",
+          "test_mass": "6971/96"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "1025/16",
+          "test_mass": "1915/16"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "941/48",
+          "test_mass": "1633/48"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "7795/256",
+          "test_mass": "13985/256"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "1601/32",
+          "test_mass": "2107/24"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "23",
+          "test_mass": "2003/48"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "39",
+          "test_mass": "803/12"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "485/16",
+          "test_mass": "53"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "335/12",
+          "test_mass": "451/9"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "1397/32",
+          "test_mass": "7957/96"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "2567/36",
+          "test_mass": "1222/9"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "265/8",
+          "test_mass": "6025/96"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "2647/48",
+          "test_mass": "4853/48"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "85/2",
+          "test_mass": "155/2"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "191/4",
+          "test_mass": "763/8"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "1275/16",
+          "test_mass": "1251/8"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "487/8",
+          "test_mass": "1871/16"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "89",
+          "test_mass": "181"
+        }
+      ]
+    },
+    {
+      "environment": "A",
+      "system": "S4",
+      "calibration_n": 120,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "157",
+          "accept_mass": "157",
+          "two_stage_mean_checks": "237/20",
+          "false_accept_given_full_fail": "157/240",
+          "full_fail_given_accept": "1"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "65841/1820",
+          "accept_mass": "65841/1820",
+          "two_stage_mean_checks": "211441/36400",
+          "false_accept_given_full_fail": "21947/145600",
+          "full_fail_given_accept": "1"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "3955/128",
+          "accept_mass": "3955/128",
+          "two_stage_mean_checks": "2839/512",
+          "false_accept_given_full_fail": "791/6144",
+          "full_fail_given_accept": "1"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "3",
+          "accept_mass": "3",
+          "two_stage_mean_checks": "83/20",
+          "false_accept_given_full_fail": "1/80",
+          "full_fail_given_accept": "1"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "277/36",
+          "accept_mass": "277/36",
+          "two_stage_mean_checks": "3157/720",
+          "false_accept_given_full_fail": "277/8640",
+          "full_fail_given_accept": "1"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "3",
+          "accept_mass": "3",
+          "two_stage_mean_checks": "83/20",
+          "false_accept_given_full_fail": "1/80",
+          "full_fail_given_accept": "1"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "3",
+          "accept_mass": "3",
+          "two_stage_mean_checks": "83/20",
+          "false_accept_given_full_fail": "1/80",
+          "full_fail_given_accept": "1"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "3",
+          "accept_mass": "3",
+          "two_stage_mean_checks": "83/20",
+          "false_accept_given_full_fail": "1/80",
+          "full_fail_given_accept": "1"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "11",
+          "test_mass": "3"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "103/8",
+          "test_mass": "73/8"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "613/36",
+          "test_mass": "359/18"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "51/2",
+          "test_mass": "627/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "43",
+          "test_mass": "75"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "35/4",
+          "test_mass": "49/8"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "1141/96",
+          "test_mass": "413/32"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "303/16",
+          "test_mass": "2393/96"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "137/4",
+          "test_mass": "375/8"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "287/36",
+          "test_mass": "277/36"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "55/4",
+          "test_mass": "1511/96"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "27",
+          "test_mass": "1105/36"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "75/8",
+          "test_mass": "19/2"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "81/4",
+          "test_mass": "337/16"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "15",
+          "test_mass": "15"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "115/8",
+          "test_mass": "197/16"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "607/32",
+          "test_mass": "1205/48"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "1361/48",
+          "test_mass": "2261/48"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "385/8",
+          "test_mass": "1385/16"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "419/32",
+          "test_mass": "1583/96"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "1343/64",
+          "test_mass": "3955/128"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "3677/96",
+          "test_mass": "901/16"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "713/48",
+          "test_mass": "1873/96"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "2833/96",
+          "test_mass": "3637/96"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "341/16",
+          "test_mass": "405/16"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "127/6",
+          "test_mass": "1141/36"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "1537/48",
+          "test_mass": "927/16"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "494/9",
+          "test_mass": "925/9"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "747/32",
+          "test_mass": "1843/48"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "1385/32",
+          "test_mass": "6623/96"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "129/4",
+          "test_mass": "139/3"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "585/16",
+          "test_mass": "577/8"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "255/4",
+          "test_mass": "126"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "785/16",
+          "test_mass": "85"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "74",
+          "test_mass": "157"
+        }
+      ]
+    },
+    {
+      "environment": "A",
+      "system": "S5",
+      "calibration_n": 120,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "136",
+          "accept_mass": "136",
+          "two_stage_mean_checks": "54/5",
+          "false_accept_given_full_fail": "17/30",
+          "full_fail_given_accept": "1"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "3087/130",
+          "accept_mass": "3087/130",
+          "two_stage_mean_checks": "13487/2600",
+          "false_accept_given_full_fail": "1029/10400",
+          "full_fail_given_accept": "1"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "4839/256",
+          "accept_mass": "4839/256",
+          "two_stage_mean_checks": "25319/5120",
+          "false_accept_given_full_fail": "1613/20480",
+          "full_fail_given_accept": "1"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "1",
+          "accept_mass": "1",
+          "two_stage_mean_checks": "81/20",
+          "false_accept_given_full_fail": "1/240",
+          "full_fail_given_accept": "1"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "1",
+          "accept_mass": "1",
+          "two_stage_mean_checks": "81/20",
+          "false_accept_given_full_fail": "1/240",
+          "full_fail_given_accept": "1"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "1",
+          "accept_mass": "1",
+          "two_stage_mean_checks": "81/20",
+          "false_accept_given_full_fail": "1/240",
+          "full_fail_given_accept": "1"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "1",
+          "accept_mass": "1",
+          "two_stage_mean_checks": "81/20",
+          "false_accept_given_full_fail": "1/240",
+          "full_fail_given_accept": "1"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 240,
+          "full_pass": 0,
+          "full_fail": 240,
+          "false_accept_mass": "1",
+          "accept_mass": "1",
+          "two_stage_mean_checks": "81/20",
+          "false_accept_given_full_fail": "1/240",
+          "full_fail_given_accept": "1"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "7",
+          "test_mass": "1"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "10",
+          "test_mass": "15/4"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "527/36",
+          "test_mass": "43/4"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "181/8",
+          "test_mass": "401/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "37",
+          "test_mass": "58"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "121/16",
+          "test_mass": "11/4"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "1049/96",
+          "test_mass": "209/32"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "137/8",
+          "test_mass": "341/24"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "113/4",
+          "test_mass": "475/16"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "293/36",
+          "test_mass": "137/36"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "619/48",
+          "test_mass": "131/16"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "89/4",
+          "test_mass": "305/18"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "153/16",
+          "test_mass": "69/16"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "139/8",
+          "test_mass": "155/16"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "13",
+          "test_mass": "4"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "179/16",
+          "test_mass": "45/8"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "1561/96",
+          "test_mass": "1373/96"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "201/8",
+          "test_mass": "1511/48"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "329/8",
+          "test_mass": "533/8"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "391/32",
+          "test_mass": "433/48"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "4933/256",
+          "test_mass": "4839/256"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "1549/48",
+          "test_mass": "611/16"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "349/24",
+          "test_mass": "1067/96"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "617/24",
+          "test_mass": "1123/48"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "323/16",
+          "test_mass": "13"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "323/18",
+          "test_mass": "173/9"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "2717/96",
+          "test_mass": "3899/96"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "140/3",
+          "test_mass": "733/9"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "2089/96",
+          "test_mass": "201/8"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "907/24",
+          "test_mass": "4831/96"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "1085/36",
+          "test_mass": "373/12"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "515/16",
+          "test_mass": "53"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "881/16",
+          "test_mass": "835/8"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "359/8",
+          "test_mass": "529/8"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "67",
+          "test_mass": "136"
+        }
+      ]
+    },
+    {
+      "environment": "A",
+      "system": "pooled",
+      "calibration_n": 600,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 1200,
+          "full_pass": 119,
+          "full_fail": 1081,
+          "false_accept_mass": "790",
+          "accept_mass": "909",
+          "two_stage_mean_checks": "1309/100",
+          "false_accept_given_full_fail": "790/1081",
+          "full_fail_given_accept": "790/909"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 1200,
+          "full_pass": 119,
+          "full_fail": 1081,
+          "false_accept_mass": "259479/910",
+          "accept_mass": "367769/910",
+          "two_stage_mean_checks": "731769/91000",
+          "false_accept_given_full_fail": "259479/983710",
+          "full_fail_given_accept": "259479/367769"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 1200,
+          "full_pass": 119,
+          "full_fail": 1081,
+          "false_accept_mass": "4239/16",
+          "accept_mass": "6143/16",
+          "two_stage_mean_checks": "12543/1600",
+          "false_accept_given_full_fail": "4239/17296",
+          "full_fail_given_accept": "4239/6143"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 1200,
+          "full_pass": 119,
+          "full_fail": 1081,
+          "false_accept_mass": "62",
+          "accept_mass": "181",
+          "two_stage_mean_checks": "581/100",
+          "false_accept_given_full_fail": "62/1081",
+          "full_fail_given_accept": "62/181"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 1200,
+          "full_pass": 119,
+          "full_fail": 1081,
+          "false_accept_mass": "62",
+          "accept_mass": "181",
+          "two_stage_mean_checks": "581/100",
+          "false_accept_given_full_fail": "62/1081",
+          "full_fail_given_accept": "62/181"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 1200,
+          "full_pass": 119,
+          "full_fail": 1081,
+          "false_accept_mass": "62",
+          "accept_mass": "181",
+          "two_stage_mean_checks": "581/100",
+          "false_accept_given_full_fail": "62/1081",
+          "full_fail_given_accept": "62/181"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 1200,
+          "full_pass": 119,
+          "full_fail": 1081,
+          "false_accept_mass": "62",
+          "accept_mass": "181",
+          "two_stage_mean_checks": "581/100",
+          "false_accept_given_full_fail": "62/1081",
+          "full_fail_given_accept": "62/181"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 1200,
+          "full_pass": 119,
+          "full_fail": 1081,
+          "false_accept_mass": "62",
+          "accept_mass": "181",
+          "two_stage_mean_checks": "581/100",
+          "false_accept_given_full_fail": "62/1081",
+          "full_fail_given_accept": "62/181"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "58",
+          "test_mass": "62"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "1235/16",
+          "test_mass": "239/2"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "427/4",
+          "test_mass": "1783/9"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "2459/16",
+          "test_mass": "4983/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "229",
+          "test_mass": "487"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "58",
+          "test_mass": "1537/16"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "1305/16",
+          "test_mass": "15041/96"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "11537/96",
+          "test_mass": "3845/16"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "735/4",
+          "test_mass": "2903/8"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "247/4",
+          "test_mass": "373/3"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "8957/96",
+          "test_mass": "18229/96"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "1325/9",
+          "test_mass": "10201/36"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "1145/16",
+          "test_mass": "2429/16"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "1857/16",
+          "test_mass": "3663/16"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "90",
+          "test_mass": "188"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "1319/16",
+          "test_mass": "1053/8"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "10945/96",
+          "test_mass": "1307/6"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "15863/96",
+          "test_mass": "2051/6"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "1999/8",
+          "test_mass": "2137/4"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "8357/96",
+          "test_mass": "16549/96"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "8271/64",
+          "test_mass": "4239/16"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "19265/96",
+          "test_mass": "19277/48"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "9607/96",
+          "test_mass": "20029/96"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "7675/48",
+          "test_mass": "30263/96"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "251/2",
+          "test_mass": "4031/16"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "1097/9",
+          "test_mass": "4361/18"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "17207/96",
+          "test_mass": "36637/96"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "2485/9",
+          "test_mass": "3575/6"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "13415/96",
+          "test_mass": "9447/32"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "21269/96",
+          "test_mass": "21707/48"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "1574/9",
+          "test_mass": "3179/9"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "3133/16",
+          "test_mass": "6917/16"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "4953/16",
+          "test_mass": "1361/2"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "3941/16",
+          "test_mass": "8235/16"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "350",
+          "test_mass": "790"
+        }
+      ]
+    },
+    {
+      "environment": "B",
+      "system": "S1",
+      "calibration_n": 48,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 144,
+          "full_pass": 117,
+          "full_fail": 27,
+          "false_accept_mass": "25",
+          "accept_mass": "142",
+          "two_stage_mean_checks": "95/6",
+          "false_accept_given_full_fail": "25/27",
+          "full_fail_given_accept": "25/142"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 144,
+          "full_pass": 117,
+          "full_fail": 27,
+          "false_accept_mass": "27317/1820",
+          "accept_mass": "240257/1820",
+          "two_stage_mean_checks": "327617/21840",
+          "false_accept_given_full_fail": "27317/49140",
+          "full_fail_given_accept": "27317/240257"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 144,
+          "full_pass": 117,
+          "full_fail": 27,
+          "false_accept_mass": "469/32",
+          "accept_mass": "4213/32",
+          "two_stage_mean_checks": "5749/384",
+          "false_accept_given_full_fail": "469/864",
+          "full_fail_given_accept": "469/4213"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 117,
+          "full_fail": 27,
+          "false_accept_mass": "6",
+          "accept_mass": "123",
+          "two_stage_mean_checks": "57/4",
+          "false_accept_given_full_fail": "2/9",
+          "full_fail_given_accept": "2/41"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 117,
+          "full_fail": 27,
+          "false_accept_mass": "6",
+          "accept_mass": "123",
+          "two_stage_mean_checks": "57/4",
+          "false_accept_given_full_fail": "2/9",
+          "full_fail_given_accept": "2/41"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 117,
+          "full_fail": 27,
+          "false_accept_mass": "6",
+          "accept_mass": "123",
+          "two_stage_mean_checks": "57/4",
+          "false_accept_given_full_fail": "2/9",
+          "full_fail_given_accept": "2/41"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 117,
+          "full_fail": 27,
+          "false_accept_mass": "6",
+          "accept_mass": "123",
+          "two_stage_mean_checks": "57/4",
+          "false_accept_given_full_fail": "2/9",
+          "full_fail_given_accept": "2/41"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 117,
+          "full_fail": 27,
+          "false_accept_mass": "6",
+          "accept_mass": "123",
+          "two_stage_mean_checks": "57/4",
+          "false_accept_given_full_fail": "2/9",
+          "full_fail_given_accept": "2/41"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "0",
+          "test_mass": "6"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "0",
+          "test_mass": "143/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "1/2",
+          "test_mass": "149/12"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "7/4",
+          "test_mass": "263/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "4",
+          "test_mass": "23"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "0",
+          "test_mass": "57/8"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "7/24",
+          "test_mass": "335/32"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "17/16",
+          "test_mass": "57/4"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "5/2",
+          "test_mass": "311/16"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "5/36",
+          "test_mass": "313/36"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "13/24",
+          "test_mass": "49/4"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "4/3",
+          "test_mass": "197/12"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "3/16",
+          "test_mass": "167/16"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "1/2",
+          "test_mass": "223/16"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "0",
+          "test_mass": "12"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "0",
+          "test_mass": "9"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "11/24",
+          "test_mass": "101/8"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "13/8",
+          "test_mass": "135/8"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "15/4",
+          "test_mass": "47/2"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "25/96",
+          "test_mass": "32/3"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "31/32",
+          "test_mass": "469/32"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "37/16",
+          "test_mass": "159/8"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "23/48",
+          "test_mass": "101/8"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "29/24",
+          "test_mass": "407/24"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "7/16",
+          "test_mass": "29/2"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "5/12",
+          "test_mass": "77/6"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "3/2",
+          "test_mass": "277/16"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "7/2",
+          "test_mass": "24"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "7/8",
+          "test_mass": "241/16"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "17/8",
+          "test_mass": "325/16"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "13/12",
+          "test_mass": "35/2"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "11/8",
+          "test_mass": "71/4"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "13/4",
+          "test_mass": "49/2"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "31/16",
+          "test_mass": "83/4"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "3",
+          "test_mass": "25"
+        }
+      ]
+    },
+    {
+      "environment": "B",
+      "system": "S2",
+      "calibration_n": 48,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 144,
+          "full_pass": 110,
+          "full_fail": 34,
+          "false_accept_mass": "30",
+          "accept_mass": "140",
+          "two_stage_mean_checks": "47/3",
+          "false_accept_given_full_fail": "15/17",
+          "full_fail_given_accept": "3/14"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 144,
+          "full_pass": 110,
+          "full_fail": 34,
+          "false_accept_mass": "29801/1820",
+          "accept_mass": "230001/1820",
+          "two_stage_mean_checks": "105787/7280",
+          "false_accept_given_full_fail": "1753/3640",
+          "full_fail_given_accept": "29801/230001"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 144,
+          "full_pass": 110,
+          "full_fail": 34,
+          "false_accept_mass": "1009/64",
+          "accept_mass": "8049/64",
+          "two_stage_mean_checks": "3707/256",
+          "false_accept_given_full_fail": "1009/2176",
+          "full_fail_given_accept": "1009/8049"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 110,
+          "full_fail": 34,
+          "false_accept_mass": "5",
+          "accept_mass": "115",
+          "two_stage_mean_checks": "163/12",
+          "false_accept_given_full_fail": "5/34",
+          "full_fail_given_accept": "1/23"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 110,
+          "full_fail": 34,
+          "false_accept_mass": "5",
+          "accept_mass": "115",
+          "two_stage_mean_checks": "163/12",
+          "false_accept_given_full_fail": "5/34",
+          "full_fail_given_accept": "1/23"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 110,
+          "full_fail": 34,
+          "false_accept_mass": "5",
+          "accept_mass": "115",
+          "two_stage_mean_checks": "163/12",
+          "false_accept_given_full_fail": "5/34",
+          "full_fail_given_accept": "1/23"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 110,
+          "full_fail": 34,
+          "false_accept_mass": "5",
+          "accept_mass": "115",
+          "two_stage_mean_checks": "163/12",
+          "false_accept_given_full_fail": "5/34",
+          "full_fail_given_accept": "1/23"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 110,
+          "full_fail": 34,
+          "false_accept_mass": "5",
+          "accept_mass": "115",
+          "two_stage_mean_checks": "163/12",
+          "false_accept_given_full_fail": "5/34",
+          "full_fail_given_accept": "1/23"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "2",
+          "test_mass": "5"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "71/16",
+          "test_mass": "33/4"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "22/3",
+          "test_mass": "145/12"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "169/16",
+          "test_mass": "281/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "14",
+          "test_mass": "25"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "59/16",
+          "test_mass": "109/16"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "103/16",
+          "test_mass": "125/12"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "303/32",
+          "test_mass": "489/32"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "51/4",
+          "test_mass": "349/16"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "205/36",
+          "test_mass": "109/12"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "273/32",
+          "test_mass": "1283/96"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "139/12",
+          "test_mass": "169/9"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "125/16",
+          "test_mass": "95/8"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "171/16",
+          "test_mass": "263/16"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "10",
+          "test_mass": "15"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "9/2",
+          "test_mass": "17/2"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "179/24",
+          "test_mass": "99/8"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "43/4",
+          "test_mass": "145/8"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "57/4",
+          "test_mass": "425/16"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "313/48",
+          "test_mass": "257/24"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "613/64",
+          "test_mass": "1009/64"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "103/8",
+          "test_mass": "731/32"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "413/48",
+          "test_mass": "331/24"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "35/3",
+          "test_mass": "937/48"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "43/4",
+          "test_mass": "17"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "91/12",
+          "test_mass": "38/3"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "175/16",
+          "test_mass": "299/16"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "29/2",
+          "test_mass": "335/12"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "155/16",
+          "test_mass": "65/4"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "13",
+          "test_mass": "381/16"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "47/4",
+          "test_mass": "81/4"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "89/8",
+          "test_mass": "77/4"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "59/4",
+          "test_mass": "465/16"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "105/8",
+          "test_mass": "395/16"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "15",
+          "test_mass": "30"
+        }
+      ]
+    },
+    {
+      "environment": "B",
+      "system": "S3",
+      "calibration_n": 48,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 144,
+          "full_pass": 92,
+          "full_fail": 52,
+          "false_accept_mass": "43",
+          "accept_mass": "135",
+          "two_stage_mean_checks": "61/4",
+          "false_accept_given_full_fail": "43/52",
+          "full_fail_given_accept": "43/135"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 144,
+          "full_pass": 92,
+          "full_fail": 52,
+          "false_accept_mass": "6273/260",
+          "accept_mass": "30193/260",
+          "two_stage_mean_checks": "42673/3120",
+          "false_accept_given_full_fail": "6273/13520",
+          "full_fail_given_accept": "6273/30193"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 144,
+          "full_pass": 92,
+          "full_fail": 52,
+          "false_accept_mass": "761/32",
+          "accept_mass": "3705/32",
+          "two_stage_mean_checks": "1747/128",
+          "false_accept_given_full_fail": "761/1664",
+          "full_fail_given_accept": "761/3705"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 92,
+          "full_fail": 52,
+          "false_accept_mass": "8",
+          "accept_mass": "100",
+          "two_stage_mean_checks": "37/3",
+          "false_accept_given_full_fail": "2/13",
+          "full_fail_given_accept": "2/25"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 92,
+          "full_fail": 52,
+          "false_accept_mass": "8",
+          "accept_mass": "100",
+          "two_stage_mean_checks": "37/3",
+          "false_accept_given_full_fail": "2/13",
+          "full_fail_given_accept": "2/25"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 92,
+          "full_fail": 52,
+          "false_accept_mass": "8",
+          "accept_mass": "100",
+          "two_stage_mean_checks": "37/3",
+          "false_accept_given_full_fail": "2/13",
+          "full_fail_given_accept": "2/25"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 92,
+          "full_fail": 52,
+          "false_accept_mass": "8",
+          "accept_mass": "100",
+          "two_stage_mean_checks": "37/3",
+          "false_accept_given_full_fail": "2/13",
+          "full_fail_given_accept": "2/25"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 92,
+          "full_fail": 52,
+          "false_accept_mass": "8",
+          "accept_mass": "100",
+          "two_stage_mean_checks": "37/3",
+          "false_accept_given_full_fail": "2/13",
+          "full_fail_given_accept": "2/25"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "2",
+          "test_mass": "8"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "7/2",
+          "test_mass": "107/8"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "193/36",
+          "test_mass": "235/12"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "121/16",
+          "test_mass": "433/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "10",
+          "test_mass": "37"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "43/16",
+          "test_mass": "91/8"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "69/16",
+          "test_mass": "403/24"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "205/32",
+          "test_mass": "2195/96"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "35/4",
+          "test_mass": "483/16"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "127/36",
+          "test_mass": "169/12"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "509/96",
+          "test_mass": "1837/96"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "89/12",
+          "test_mass": "893/36"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "35/8",
+          "test_mass": "63/4"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "99/16",
+          "test_mass": "323/16"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "5",
+          "test_mass": "16"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "63/16",
+          "test_mass": "14"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "17/3",
+          "test_mass": "61/3"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "191/24",
+          "test_mass": "2695/96"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "21/2",
+          "test_mass": "611/16"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "73/16",
+          "test_mass": "557/32"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "417/64",
+          "test_mass": "761/32"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "9",
+          "test_mass": "503/16"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "521/96",
+          "test_mass": "159/8"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "181/24",
+          "test_mass": "827/32"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "25/4",
+          "test_mass": "167/8"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "25/4",
+          "test_mass": "253/12"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "135/16",
+          "test_mass": "933/32"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "67/6",
+          "test_mass": "358/9"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "109/16",
+          "test_mass": "791/32"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "297/32",
+          "test_mass": "1053/32"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "31/4",
+          "test_mass": "323/12"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "147/16",
+          "test_mass": "121/4"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "193/16",
+          "test_mass": "83/2"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "155/16",
+          "test_mass": "275/8"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "13",
+          "test_mass": "43"
+        }
+      ]
+    },
+    {
+      "environment": "B",
+      "system": "S4",
+      "calibration_n": 48,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 144,
+          "full_pass": 84,
+          "full_fail": 60,
+          "false_accept_mass": "47",
+          "accept_mass": "131",
+          "two_stage_mean_checks": "179/12",
+          "false_accept_given_full_fail": "47/60",
+          "full_fail_given_accept": "47/131"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 144,
+          "full_pass": 84,
+          "full_fail": 60,
+          "false_accept_mass": "10929/455",
+          "accept_mass": "49149/455",
+          "two_stage_mean_checks": "23663/1820",
+          "false_accept_given_full_fail": "3643/9100",
+          "full_fail_given_accept": "3643/16383"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 144,
+          "full_pass": 84,
+          "full_fail": 60,
+          "false_accept_mass": "6029/256",
+          "accept_mass": "27533/256",
+          "two_stage_mean_checks": "39821/3072",
+          "false_accept_given_full_fail": "6029/15360",
+          "full_fail_given_accept": "6029/27533"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 84,
+          "full_fail": 60,
+          "false_accept_mass": "7",
+          "accept_mass": "91",
+          "two_stage_mean_checks": "139/12",
+          "false_accept_given_full_fail": "7/60",
+          "full_fail_given_accept": "1/13"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 84,
+          "full_fail": 60,
+          "false_accept_mass": "7",
+          "accept_mass": "91",
+          "two_stage_mean_checks": "139/12",
+          "false_accept_given_full_fail": "7/60",
+          "full_fail_given_accept": "1/13"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 84,
+          "full_fail": 60,
+          "false_accept_mass": "7",
+          "accept_mass": "91",
+          "two_stage_mean_checks": "139/12",
+          "false_accept_given_full_fail": "7/60",
+          "full_fail_given_accept": "1/13"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 84,
+          "full_fail": 60,
+          "false_accept_mass": "7",
+          "accept_mass": "91",
+          "two_stage_mean_checks": "139/12",
+          "false_accept_given_full_fail": "7/60",
+          "full_fail_given_accept": "1/13"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 84,
+          "full_fail": 60,
+          "false_accept_mass": "7",
+          "accept_mass": "91",
+          "two_stage_mean_checks": "139/12",
+          "false_accept_given_full_fail": "7/60",
+          "full_fail_given_accept": "1/13"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "2",
+          "test_mass": "7"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "9/2",
+          "test_mass": "193/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "7",
+          "test_mass": "631/36"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "161/16",
+          "test_mass": "383/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "14",
+          "test_mass": "32"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "15/4",
+          "test_mass": "165/16"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "6",
+          "test_mass": "1513/96"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "205/24",
+          "test_mass": "2117/96"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "23/2",
+          "test_mass": "467/16"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "5",
+          "test_mass": "124/9"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "685/96",
+          "test_mass": "955/48"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "28/3",
+          "test_mass": "959/36"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "93/16",
+          "test_mass": "35/2"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "61/8",
+          "test_mass": "24"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "6",
+          "test_mass": "21"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "9/2",
+          "test_mass": "25/2"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "7",
+          "test_mass": "1775/96"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "81/8",
+          "test_mass": "205/8"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "57/4",
+          "test_mass": "555/16"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "6",
+          "test_mass": "531/32"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "551/64",
+          "test_mass": "6029/256"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "559/48",
+          "test_mass": "3037/96"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "691/96",
+          "test_mass": "2029/96"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "19/2",
+          "test_mass": "86/3"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "31/4",
+          "test_mass": "205/8"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "7",
+          "test_mass": "235/12"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "245/24",
+          "test_mass": "883/32"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "523/36",
+          "test_mass": "455/12"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "835/96",
+          "test_mass": "151/6"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "71/6",
+          "test_mass": "3293/96"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "39/4",
+          "test_mass": "92/3"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "165/16",
+          "test_mass": "119/4"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "15",
+          "test_mass": "42"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "97/8",
+          "test_mass": "591/16"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "16",
+          "test_mass": "47"
+        }
+      ]
+    },
+    {
+      "environment": "B",
+      "system": "S5",
+      "calibration_n": 48,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 144,
+          "full_pass": 18,
+          "full_fail": 126,
+          "false_accept_mass": "111",
+          "accept_mass": "129",
+          "two_stage_mean_checks": "59/4",
+          "false_accept_given_full_fail": "37/42",
+          "full_fail_given_accept": "37/43"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 144,
+          "full_pass": 18,
+          "full_fail": 126,
+          "false_accept_mass": "51391/910",
+          "accept_mass": "67771/910",
+          "two_stage_mean_checks": "111451/10920",
+          "false_accept_given_full_fail": "51391/114660",
+          "full_fail_given_accept": "51391/67771"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 144,
+          "full_pass": 18,
+          "full_fail": 126,
+          "false_accept_mass": "13909/256",
+          "accept_mass": "18517/256",
+          "two_stage_mean_checks": "30805/3072",
+          "false_accept_given_full_fail": "1987/4608",
+          "full_fail_given_accept": "13909/18517"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 18,
+          "full_fail": 126,
+          "false_accept_mass": "16",
+          "accept_mass": "34",
+          "two_stage_mean_checks": "41/6",
+          "false_accept_given_full_fail": "8/63",
+          "full_fail_given_accept": "8/17"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 18,
+          "full_fail": 126,
+          "false_accept_mass": "16",
+          "accept_mass": "34",
+          "two_stage_mean_checks": "41/6",
+          "false_accept_given_full_fail": "8/63",
+          "full_fail_given_accept": "8/17"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 18,
+          "full_fail": 126,
+          "false_accept_mass": "16",
+          "accept_mass": "34",
+          "two_stage_mean_checks": "41/6",
+          "false_accept_given_full_fail": "8/63",
+          "full_fail_given_accept": "8/17"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 18,
+          "full_fail": 126,
+          "false_accept_mass": "16",
+          "accept_mass": "34",
+          "two_stage_mean_checks": "41/6",
+          "false_accept_given_full_fail": "8/63",
+          "full_fail_given_accept": "8/17"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 144,
+          "full_pass": 18,
+          "full_fail": 126,
+          "false_accept_mass": "16",
+          "accept_mass": "34",
+          "two_stage_mean_checks": "41/6",
+          "false_accept_given_full_fail": "8/63",
+          "full_fail_given_accept": "8/17"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "3",
+          "test_mass": "16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "57/8",
+          "test_mass": "435/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "235/18",
+          "test_mass": "1519/36"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "335/16",
+          "test_mass": "495/8"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "31",
+          "test_mass": "86"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "23/4",
+          "test_mass": "349/16"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "1033/96",
+          "test_mass": "3331/96"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "847/48",
+          "test_mass": "2483/48"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "211/8",
+          "test_mass": "291/4"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "53/6",
+          "test_mass": "262/9"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "1405/96",
+          "test_mass": "1405/32"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "797/36",
+          "test_mass": "749/12"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "195/16",
+          "test_mass": "605/16"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "297/16",
+          "test_mass": "215/4"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "16",
+          "test_mass": "46"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "59/8",
+          "test_mass": "231/8"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "53/4",
+          "test_mass": "2123/48"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "64/3",
+          "test_mass": "2085/32"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "505/16",
+          "test_mass": "1477/16"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "1057/96",
+          "test_mass": "3521/96"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "143/8",
+          "test_mass": "13909/256"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "859/32",
+          "test_mass": "309/4"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "355/24",
+          "test_mass": "1109/24"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "1073/48",
+          "test_mass": "3145/48"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "149/8",
+          "test_mass": "899/16"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "41/3",
+          "test_mass": "140/3"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "349/16",
+          "test_mass": "2195/32"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "389/12",
+          "test_mass": "889/9"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "585/32",
+          "test_mass": "917/16"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "219/8",
+          "test_mass": "491/6"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "68/3",
+          "test_mass": "827/12"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "359/16",
+          "test_mass": "1157/16"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "533/16",
+          "test_mass": "1683/16"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "28",
+          "test_mass": "1383/16"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "34",
+          "test_mass": "111"
+        }
+      ]
+    },
+    {
+      "environment": "B",
+      "system": "pooled",
+      "calibration_n": 240,
+      "policies": {
+        "local4": {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "n": 720,
+          "full_pass": 421,
+          "full_fail": 299,
+          "false_accept_mass": "256",
+          "accept_mass": "677",
+          "two_stage_mean_checks": "917/60",
+          "false_accept_given_full_fail": "256/299",
+          "full_fail_given_accept": "256/677"
+        },
+        "uniform4": {
+          "allocation": null,
+          "n": 720,
+          "full_pass": 421,
+          "full_fail": 299,
+          "false_accept_mass": "35361/260",
+          "accept_mass": "144821/260",
+          "two_stage_mean_checks": "207221/15600",
+          "false_accept_given_full_fail": "35361/77740",
+          "full_fail_given_accept": "35361/144821"
+        },
+        "one_each": {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "n": 720,
+          "full_pass": 421,
+          "full_fail": 299,
+          "false_accept_mass": "16907/128",
+          "accept_mass": "70795/128",
+          "two_stage_mean_checks": "20303/1536",
+          "false_accept_given_full_fail": "16907/38272",
+          "full_fail_given_accept": "16907/70795"
+        },
+        "semantic4": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 720,
+          "full_pass": 421,
+          "full_fail": 299,
+          "false_accept_mass": "42",
+          "accept_mass": "463",
+          "two_stage_mean_checks": "703/60",
+          "false_accept_given_full_fail": "42/299",
+          "full_fail_given_accept": "42/463"
+        },
+        "calibrated_system": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 720,
+          "full_pass": 421,
+          "full_fail": 299,
+          "false_accept_mass": "42",
+          "accept_mass": "463",
+          "two_stage_mean_checks": "703/60",
+          "false_accept_given_full_fail": "42/299",
+          "full_fail_given_accept": "42/463"
+        },
+        "calibrated_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 720,
+          "full_pass": 421,
+          "full_fail": 299,
+          "false_accept_mass": "42",
+          "accept_mass": "463",
+          "two_stage_mean_checks": "703/60",
+          "false_accept_given_full_fail": "42/299",
+          "full_fail_given_accept": "42/463"
+        },
+        "other_environment_pooled": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 720,
+          "full_pass": 421,
+          "full_fail": 299,
+          "false_accept_mass": "42",
+          "accept_mass": "463",
+          "two_stage_mean_checks": "703/60",
+          "false_accept_given_full_fail": "42/299",
+          "full_fail_given_accept": "42/463"
+        },
+        "test_oracle": {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "n": 720,
+          "full_pass": 421,
+          "full_fail": 299,
+          "false_accept_mass": "42",
+          "accept_mass": "463",
+          "two_stage_mean_checks": "703/60",
+          "false_accept_given_full_fail": "42/299",
+          "full_fail_given_accept": "42/463"
+        }
+      },
+      "all_fixed_allocations": [
+        {
+          "allocation": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "calibration_mass": "9",
+          "test_mass": "42"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "calibration_mass": "313/16",
+          "test_mass": "1117/16"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "calibration_mass": "133/4",
+          "test_mass": "3737/36"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "calibration_mass": "407/8",
+          "test_mass": "1175/8"
+        },
+        {
+          "allocation": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "calibration_mass": "73",
+          "test_mass": "203"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "calibration_mass": "127/8",
+          "test_mass": "919/16"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "calibration_mass": "2669/96",
+          "test_mass": "8461/96"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "calibration_mass": "345/8",
+          "test_mass": "12113/96"
+        },
+        {
+          "allocation": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "calibration_mass": "495/8",
+          "test_mass": "1387/8"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "calibration_mass": "835/36",
+          "test_mass": "299/4"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "calibration_mass": "1735/48",
+          "test_mass": "10421/96"
+        },
+        {
+          "allocation": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "calibration_mass": "1865/36",
+          "test_mass": "2683/18"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "calibration_mass": "243/8",
+          "test_mass": "747/8"
+        },
+        {
+          "allocation": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "calibration_mass": "697/16",
+          "test_mass": "2053/16"
+        },
+        {
+          "allocation": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "calibration_mass": "37",
+          "test_mass": "110"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "calibration_mass": "325/16",
+          "test_mass": "583/8"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "calibration_mass": "203/6",
+          "test_mass": "10373/96"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "calibration_mass": "1243/24",
+          "test_mass": "7385/48"
+        },
+        {
+          "allocation": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "calibration_mass": "1189/16",
+          "test_mass": "861/4"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "calibration_mass": "1361/48",
+          "test_mass": "8837/96"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "calibration_mass": "2787/64",
+          "test_mass": "16907/128"
+        },
+        {
+          "allocation": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "calibration_mass": "6017/96",
+          "test_mass": "4393/24"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "calibration_mass": "73/2",
+          "test_mass": "10909/96"
+        },
+        {
+          "allocation": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "calibration_mass": "2509/48",
+          "test_mass": "15025/96"
+        },
+        {
+          "allocation": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "calibration_mass": "701/16",
+          "test_mass": "2147/16"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "calibration_mass": "419/12",
+          "test_mass": "677/6"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "calibration_mass": "2539/48",
+          "test_mass": "5163/32"
+        },
+        {
+          "allocation": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "calibration_mass": "685/9",
+          "test_mass": "4111/18"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "calibration_mass": "2129/48",
+          "test_mass": "13297/96"
+        },
+        {
+          "allocation": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "calibration_mass": "6107/96",
+          "test_mass": "1159/6"
+        },
+        {
+          "allocation": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "calibration_mass": "53",
+          "test_mass": "657/4"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "calibration_mass": "871/16",
+          "test_mass": "2709/16"
+        },
+        {
+          "allocation": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "calibration_mass": "627/8",
+          "test_mass": "969/4"
+        },
+        {
+          "allocation": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "calibration_mass": "519/8",
+          "test_mass": "3251/16"
+        },
+        {
+          "allocation": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "calibration_mass": "81",
+          "test_mass": "256"
+        }
+      ]
+    }
+  ]
+}

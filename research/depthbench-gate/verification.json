@@ -1,0 +1,8 @@
+{
+  "sql_generation_groups": 2760,
+  "unique_observed_vectors": 224,
+  "subsets_per_vector": 1820,
+  "mask_subset_checks": 407680,
+  "cell_policy_and_allocation_checks": 936,
+  "status": "ok"
+}
